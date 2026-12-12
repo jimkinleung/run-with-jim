@@ -17,7 +17,7 @@ export default async function Page() {
             Howdy friends!
           </h1>
           <p className="text-pretty text-xl leading-snug md:text-2xl">
-            Jim is going on a run <span className="text-primary">Sunday morning at 8am</span>. Meet at the{' '}
+            Jim is going on a run <span className="text-primary">Monday morning at 8am</span>. Meet at the{' '}
             <span className="text-primary">Campanile</span>.
           </p>
           <p className="text-base leading-relaxed text-muted-foreground">
