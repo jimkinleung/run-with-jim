@@ -7,7 +7,7 @@ const _geistSans = Geist({ subsets: ['latin'] })
 const _geistMono = Geist_Mono({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Sunday Run with Jim',
+  title: 'Run with Jim',
   description: 'Jim is going on a run Sunday at 8am. Meet at the Campanile.',
   generator: 'v0.app',
   icons: {
