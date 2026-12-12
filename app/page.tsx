@@ -9,7 +9,7 @@ export default async function Page() {
   const attendees = await getRsvps()
 
   return (
-    <main className="relative isolate flex h-dvh items-center justify-center overflow-hidden p-4">
+    <main className="relative isolate flex min-h-dvh items-center justify-center overflow-x-hidden p-4">
       <TrailBackground />
       <div className="flex w-full max-w-2xl flex-col gap-6 rounded-2xl border border-border bg-card p-6 text-card-foreground shadow-2xl backdrop-blur-md md:p-10">
         <header className="flex flex-col gap-4">
